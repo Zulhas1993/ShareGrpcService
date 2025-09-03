@@ -1,23 +1,18 @@
+using DoctorService.Data;
 using DoctorService.Services;
+using Microsoft.EntityFrameworkCore;
 using Grpc.Reflection;
 using Grpc.Reflection.V1Alpha;
-using Microsoft.AspNetCore.Server.Kestrel.Core;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add gRPC services
-builder.Services.AddGrpc();
-builder.Services.AddGrpcReflection(); // <-- enable reflection
+// Add EF Core
+builder.Services.AddDbContext<DoctorDbContext>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
-// Configure Kestrel to use HTTP/2 with HTTPS
-builder.WebHost.ConfigureKestrel(options =>
-{
-    options.ListenLocalhost(7300, listenOptions =>
-    {
-        listenOptions.Protocols = HttpProtocols.Http2; // MUST use HTTP/2
-        listenOptions.UseHttps(); // MUST use HTTPS for gRPC
-    });
-});
+// Add gRPC
+builder.Services.AddGrpc();
+builder.Services.AddGrpcReflection(); // Reflection for clients like Postman/grpcurl
 
 var app = builder.Build();
 
@@ -27,10 +22,10 @@ app.MapGrpcService<DoctorServiceImpl>();
 // Enable reflection only in Development
 if (app.Environment.IsDevelopment())
 {
-    app.MapGrpcReflectionService(); // <-- expose reflection endpoint
+    app.MapGrpcReflectionService();
 }
 
-// Optional: basic HTTP endpoint
+// Optional: simple GET endpoint for health check
 app.MapGet("/", () => "DoctorService running...");
 
 app.Run();

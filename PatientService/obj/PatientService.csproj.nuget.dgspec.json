@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "E:\\JP_File\\ShareGrpc\\Healthcare.Grpc.Shared\\PatientService\\PatientService.csproj": {}
+    "E:\\JP_File\\ShareGrpcService\\ShareGrpcService\\PatientService\\PatientService.csproj": {}
   },
   "projects": {
-    "E:\\JP_File\\ShareGrpc\\Healthcare.Grpc.Shared\\Healthcare.Grpc.Shared\\Healthcare.Grpc.Shared.csproj": {
+    "E:\\JP_File\\ShareGrpcService\\ShareGrpcService\\Healthcare.Grpc.Shared\\Healthcare.Grpc.Shared.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\JP_File\\ShareGrpc\\Healthcare.Grpc.Shared\\Healthcare.Grpc.Shared\\Healthcare.Grpc.Shared.csproj",
+        "projectUniqueName": "E:\\JP_File\\ShareGrpcService\\ShareGrpcService\\Healthcare.Grpc.Shared\\Healthcare.Grpc.Shared.csproj",
         "projectName": "Healthcare.Grpc.Shared",
-        "projectPath": "E:\\JP_File\\ShareGrpc\\Healthcare.Grpc.Shared\\Healthcare.Grpc.Shared\\Healthcare.Grpc.Shared.csproj",
+        "projectPath": "E:\\JP_File\\ShareGrpcService\\ShareGrpcService\\Healthcare.Grpc.Shared\\Healthcare.Grpc.Shared.csproj",
         "packagesPath": "C:\\Users\\admin\\.nuget\\packages\\",
-        "outputPath": "E:\\JP_File\\ShareGrpc\\Healthcare.Grpc.Shared\\Healthcare.Grpc.Shared\\obj\\",
+        "outputPath": "E:\\JP_File\\ShareGrpcService\\ShareGrpcService\\Healthcare.Grpc.Shared\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -84,14 +84,14 @@
         }
       }
     },
-    "E:\\JP_File\\ShareGrpc\\Healthcare.Grpc.Shared\\PatientService\\PatientService.csproj": {
+    "E:\\JP_File\\ShareGrpcService\\ShareGrpcService\\PatientService\\PatientService.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\JP_File\\ShareGrpc\\Healthcare.Grpc.Shared\\PatientService\\PatientService.csproj",
+        "projectUniqueName": "E:\\JP_File\\ShareGrpcService\\ShareGrpcService\\PatientService\\PatientService.csproj",
         "projectName": "PatientService",
-        "projectPath": "E:\\JP_File\\ShareGrpc\\Healthcare.Grpc.Shared\\PatientService\\PatientService.csproj",
+        "projectPath": "E:\\JP_File\\ShareGrpcService\\ShareGrpcService\\PatientService\\PatientService.csproj",
         "packagesPath": "C:\\Users\\admin\\.nuget\\packages\\",
-        "outputPath": "E:\\JP_File\\ShareGrpc\\Healthcare.Grpc.Shared\\PatientService\\obj\\",
+        "outputPath": "E:\\JP_File\\ShareGrpcService\\ShareGrpcService\\PatientService\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -113,8 +113,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "E:\\JP_File\\ShareGrpc\\Healthcare.Grpc.Shared\\Healthcare.Grpc.Shared\\Healthcare.Grpc.Shared.csproj": {
-                "projectPath": "E:\\JP_File\\ShareGrpc\\Healthcare.Grpc.Shared\\Healthcare.Grpc.Shared\\Healthcare.Grpc.Shared.csproj"
+              "E:\\JP_File\\ShareGrpcService\\ShareGrpcService\\Healthcare.Grpc.Shared\\Healthcare.Grpc.Shared.csproj": {
+                "projectPath": "E:\\JP_File\\ShareGrpcService\\ShareGrpcService\\Healthcare.Grpc.Shared\\Healthcare.Grpc.Shared.csproj"
               }
             }
           }
@@ -136,6 +136,20 @@
             "Grpc.AspNetCore.Server.Reflection": {
               "target": "Package",
               "version": "[2.71.0, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.8, )"
             }
           },
           "imports": [

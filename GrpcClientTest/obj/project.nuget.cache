@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "YachOLQOodxABFknoZJyOZU+w1CXvHrlZRwC38aoHCQBr9psEsVZ1p7JG3XEzZlydX6qQd0FKK2JeFrcG9Ap6g==",
+  "dgSpecHash": "3KahuqyaMULhlnIFhGhr9QrQna/0u4rKh8s9lSKPf7/aZL5QYk9mDL8c/njCts6YrG5HwOyeVNuZkyUgkUxkfg==",
   "success": true,
-  "projectFilePath": "E:\\JP_File\\ShareGrpc\\Healthcare.Grpc.Shared\\GrpcClientTest\\GrpcClientTest.csproj",
+  "projectFilePath": "E:\\JP_File\\ShareGrpcService\\ShareGrpcService\\GrpcClientTest\\GrpcClientTest.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\admin\\.nuget\\packages\\google.protobuf\\3.32.0\\google.protobuf.3.32.0.nupkg.sha512",
     "C:\\Users\\admin\\.nuget\\packages\\grpc.aspnetcore\\2.71.0\\grpc.aspnetcore.2.71.0.nupkg.sha512",

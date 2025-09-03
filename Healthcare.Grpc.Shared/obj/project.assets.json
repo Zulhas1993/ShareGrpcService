@@ -803,11 +803,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\JP_File\\ShareGrpc\\Healthcare.Grpc.Shared\\Healthcare.Grpc.Shared\\Healthcare.Grpc.Shared.csproj",
+      "projectUniqueName": "E:\\JP_File\\ShareGrpcService\\ShareGrpcService\\Healthcare.Grpc.Shared\\Healthcare.Grpc.Shared.csproj",
       "projectName": "Healthcare.Grpc.Shared",
-      "projectPath": "E:\\JP_File\\ShareGrpc\\Healthcare.Grpc.Shared\\Healthcare.Grpc.Shared\\Healthcare.Grpc.Shared.csproj",
+      "projectPath": "E:\\JP_File\\ShareGrpcService\\ShareGrpcService\\Healthcare.Grpc.Shared\\Healthcare.Grpc.Shared.csproj",
       "packagesPath": "C:\\Users\\admin\\.nuget\\packages\\",
-      "outputPath": "E:\\JP_File\\ShareGrpc\\Healthcare.Grpc.Shared\\Healthcare.Grpc.Shared\\obj\\",
+      "outputPath": "E:\\JP_File\\ShareGrpcService\\ShareGrpcService\\Healthcare.Grpc.Shared\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

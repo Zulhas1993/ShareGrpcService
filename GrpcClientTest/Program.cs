@@ -1,6 +1,7 @@
 ﻿using Grpc.Net.Client;
 using Healthcare.Grpc.Shared;
 using System;
+using System.Net.Http;
 using System.Threading.Tasks;
 
 class Program
@@ -11,14 +12,20 @@ class Program
         AppContext.SetSwitch("System.Net.Http.SocketsHttpHandler.Http2UnencryptedSupport", true);
 
         // gRPC service addresses
-        var doctorServiceUrl = "https://localhost:7300";
+        var doctorServiceUrl = "https://localhost:7300";       // HTTPS recommended
         var patientServiceUrl = "https://localhost:7056";
         var prescriptionServiceUrl = "https://localhost:7141";
 
-        // Create channels
-        using var doctorChannel = GrpcChannel.ForAddress(doctorServiceUrl);
-        using var patientChannel = GrpcChannel.ForAddress(patientServiceUrl);
-        using var prescriptionChannel = GrpcChannel.ForAddress(prescriptionServiceUrl);
+        // Create channels with certificate bypass for local dev
+        var httpHandler = new HttpClientHandler
+        {
+            ServerCertificateCustomValidationCallback =
+                HttpClientHandler.DangerousAcceptAnyServerCertificateValidator
+        };
+
+        using var doctorChannel = GrpcChannel.ForAddress(doctorServiceUrl, new GrpcChannelOptions { HttpHandler = httpHandler });
+        using var patientChannel = GrpcChannel.ForAddress(patientServiceUrl, new GrpcChannelOptions { HttpHandler = httpHandler });
+        using var prescriptionChannel = GrpcChannel.ForAddress(prescriptionServiceUrl, new GrpcChannelOptions { HttpHandler = httpHandler });
 
         // Create gRPC clients
         var doctorClient = new DoctorService.DoctorServiceClient(doctorChannel);
@@ -28,16 +35,13 @@ class Program
         try
         {
             // Call DoctorService
-            var doctorRequest = new DoctorRequest { Id = 1 };
-            var doctorResponse = await doctorClient.GetDoctorByIdAsync(doctorRequest);
+            var doctorResponse = await doctorClient.GetDoctorByIdAsync(new DoctorRequest { Id = 3 });
 
             // Call PatientService
-            var patientRequest = new PatientRequest { Id = 1 };
-            var patientResponse = await patientClient.GetPatientByIdAsync(patientRequest);
+            var patientResponse = await patientClient.GetPatientByIdAsync(new PatientRequest { Id = 1 });
 
             // Call PrescriptionService
-            var prescriptionRequest = new PrescriptionRequest { Id = 1 };
-            var prescriptionResponse = await prescriptionClient.GetPrescriptionByIdAsync(prescriptionRequest);
+            var prescriptionResponse = await prescriptionClient.GetPrescriptionByIdAsync(new PrescriptionRequest { Id = 1 });
 
             // Display results
             Console.WriteLine("===== Doctor =====");
