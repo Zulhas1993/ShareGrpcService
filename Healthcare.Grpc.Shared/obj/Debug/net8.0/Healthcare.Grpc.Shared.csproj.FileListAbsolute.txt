@@ -1,0 +1,12 @@
+E:\JP_File\ShareGrpc\Healthcare.Grpc.Shared\Healthcare.Grpc.Shared\bin\Debug\net8.0\Healthcare.Grpc.Shared.deps.json
+E:\JP_File\ShareGrpc\Healthcare.Grpc.Shared\Healthcare.Grpc.Shared\bin\Debug\net8.0\Healthcare.Grpc.Shared.dll
+E:\JP_File\ShareGrpc\Healthcare.Grpc.Shared\Healthcare.Grpc.Shared\bin\Debug\net8.0\Healthcare.Grpc.Shared.pdb
+E:\JP_File\ShareGrpc\Healthcare.Grpc.Shared\Healthcare.Grpc.Shared\obj\Debug\net8.0\Healthcare.Grpc.Shared.csproj.AssemblyReference.cache
+E:\JP_File\ShareGrpc\Healthcare.Grpc.Shared\Healthcare.Grpc.Shared\obj\Debug\net8.0\Healthcare.Grpc.Shared.GeneratedMSBuildEditorConfig.editorconfig
+E:\JP_File\ShareGrpc\Healthcare.Grpc.Shared\Healthcare.Grpc.Shared\obj\Debug\net8.0\Healthcare.Grpc.Shared.AssemblyInfoInputs.cache
+E:\JP_File\ShareGrpc\Healthcare.Grpc.Shared\Healthcare.Grpc.Shared\obj\Debug\net8.0\Healthcare.Grpc.Shared.AssemblyInfo.cs
+E:\JP_File\ShareGrpc\Healthcare.Grpc.Shared\Healthcare.Grpc.Shared\obj\Debug\net8.0\Healthcare.Grpc.Shared.csproj.CoreCompileInputs.cache
+E:\JP_File\ShareGrpc\Healthcare.Grpc.Shared\Healthcare.Grpc.Shared\obj\Debug\net8.0\Healthcare.Grpc.Shared.dll
+E:\JP_File\ShareGrpc\Healthcare.Grpc.Shared\Healthcare.Grpc.Shared\obj\Debug\net8.0\refint\Healthcare.Grpc.Shared.dll
+E:\JP_File\ShareGrpc\Healthcare.Grpc.Shared\Healthcare.Grpc.Shared\obj\Debug\net8.0\Healthcare.Grpc.Shared.pdb
+E:\JP_File\ShareGrpc\Healthcare.Grpc.Shared\Healthcare.Grpc.Shared\obj\Debug\net8.0\ref\Healthcare.Grpc.Shared.dll
